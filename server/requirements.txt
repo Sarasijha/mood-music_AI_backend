@@ -1,0 +1,18 @@
+# Django Backend Requirements for Mood-Based Music Recommender
+
+# Core Framework
+Django>=4.2,<5.0  # Web framework
+djangorestframework>=3.14  # REST API framework
+djangorestframework-simplejwt>=5.3  # JWT authentication
+
+# CORS Support
+django-cors-headers>=4.0  # Cross-Origin Resource Sharing
+
+# Security & Authentication
+bcrypt>=4.0  # Password hashing
+
+# Environment Variables (optional, for production)
+python-dotenv>=1.0  # Load environment variables from .env file
+
+# Image Processing (if you need to handle album art, user avatars, etc.)
+Pillow>=10.0
